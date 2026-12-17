@@ -1,10 +1,10 @@
 # FPL Pre-Chewed Briefing — Premier FC
-Generated: 2026-12-17T12:22:08.614Z · Next: **Gameweek 16** · Deadline: **2026-12-19T11:00:00Z** (UTC)
+Generated: 2026-12-17T19:52:08.525Z · Next: **Gameweek 16** · Deadline: **2026-12-19T11:00:00Z** (UTC)
 Entry 3509857 · League "La liga money" (167948) · Finished GWs: 15
 
 ## ALERTS
 
-- No injury or availability flags in the squad.
+- INJURY/DOUBT: **Calvert-Lewin** (LEE) — status d, Knock - 75% chance of playing (chance: 75%)
 - No double gameweeks scheduled in the next 6.
 - LA LIGA MONEY: rank 5 (no change since last build).
 
@@ -26,7 +26,7 @@ Bank: £4.1m · Value: £105.0m · Chips used: wildcard@GW3, 3xc@GW4, bboost@GW7
 | Wirtz | LIV | MID | 8.1 | 7.2 | 7.2 | 3.0 | 7.75 | 25.69 | TOT(H)3 HUL(A)3 AVL(A)3 | OK |
 | Kudus | TOT | MID | 6.5 | 3.6 | 3.6 | 1.0 | 8 | 13.06 | LIV(A)4 BOU(H)3 BHA(H)4 | OK |
 | Evanilson | BOU | FWD | 6.7 | 3.8 | 3.8 | 3.5 | 5.69 | 15.3 | COV(H)2 TOT(A)3 CRY(A)2 | OK |
-| Calvert-Lewin | LEE | FWD | 6.4 | 6.6 | 6.6 | 0.7 | 3.46 | 23.35 | FUL(H)2 AVL(A)3 HUL(A)3 | OK |
+| Calvert-Lewin | LEE | FWD | 6.4 | 6.6 | 4.9 | 0.7 | 3.46 | 14.63 | FUL(H)2 AVL(A)3 HUL(A)3 | d: Knock - 75% chance of playing |
 | Isak | LIV | FWD | 9.3 | 2.6 | 2.6 | -0.3 | 2.5 | 11.14 | TOT(H)3 HUL(A)3 AVL(A)3 | OK |
 
 ## LA LIGA MONEY (main league)
@@ -54,10 +54,10 @@ David: rank 5 of 9+ · 82 pts behind 1st.
 | Player | ep_next | Next fixture | FDR | Verdict |
 | --- | --- | --- | --- | --- |
 | Wirtz | 7.2 | TOT (H) | 3 | CAPTAIN |
-| Calvert-Lewin | 6.6 | FUL (H) | 2 | vice |
-| Groß | 4.4 | IPS (H) | 2 |  |
+| Groß | 4.4 | IPS (H) | 2 | vice |
 | Rogers | 4.4 | AVL (H) | 3 |  |
 | Evanilson | 3.8 | COV (H) | 2 |  |
+| Palmer | 3.6 | AVL (H) | 3 |  |
 
 ## MODEL SCORE — top targets by position (score = form/PPG + ep_next + xGI/90 + DefCon + fixtures)
 
@@ -67,18 +67,18 @@ David: rank 5 of 9+ · 82 pts behind 1st.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Kelleher | BRE | 5.0 | 6.4 | 20.96 | 6.4 | 6.4 | 0.00 | 0 | 2.3 |
 | Tzolakis | HUL | 4.7 | 14.4 | 20.25 | 7.0 | 7.0 | 0.00 | 0 | 4.0 |
-| Verbruggen | BHA | 4.9 | 27.7 | 16.81 | 5.0 | 5.0 | 0.02 | 0 | 2.3 |
+| Verbruggen | BHA | 4.9 | 27.8 | 16.81 | 5.0 | 5.0 | 0.02 | 0 | 2.3 |
 | Roefs | SUN | 4.8 | 2.2 | 15.67 | 4.8 | 4.8 | 0.00 | 0 | 2.7 |
 
 **DEF**
 | Player | Team | £ | Owned% | Score | Form | ep_next | xGI/90 | DefCon/90 | Next 3 avg FDR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hill | BOU | 5.9 | 11.5 | 25.31 | 7.0 | 7.0 | 0.14 | 12.27 | 2.3 |
+| Hill | BOU | 5.9 | 11.6 | 25.31 | 7.0 | 7.0 | 0.14 | 12.27 | 2.3 |
 | O'Nien | SUN | 3.9 | 2.8 | 20.7 | 5.6 | 5.6 | 0.18 | 9.69 | 2.7 |
 | Thiaw | NEW | 4.9 | 2.2 | 20.53 | 6.0 | 6.0 | 0.13 | 8.81 | 3.3 |
 | Elvedi | LEE | 4.5 | 0.5 | 19.79 | 5.4 | 5.4 | 0.13 | 9.1 | 2.7 |
-| Hume | SUN | 4.1 | 2.0 | 19.7 | 5.4 | 5.4 | 0.22 | 6.94 | 2.7 |
-| Ajayi | HUL | 4.2 | 11.9 | 19.28 | 6.0 | 6.0 | 0.08 | 8.58 | 4.0 |
+| Hume | SUN | 4.1 | 2.1 | 19.7 | 5.4 | 5.4 | 0.22 | 6.94 | 2.7 |
+| Ajayi | HUL | 4.2 | 12.0 | 19.28 | 6.0 | 6.0 | 0.08 | 8.58 | 4.0 |
 | Silva | BOU | 5.2 | 6.6 | 18.84 | 4.8 | 4.8 | 0.17 | 11.2 | 2.3 |
 | Van den Berg | BRE | 4.9 | 0.4 | 18.62 | 5.0 | 5.0 | 0.05 | 8.32 | 2.3 |
 
@@ -86,25 +86,25 @@ David: rank 5 of 9+ · 82 pts behind 1st.
 | Player | Team | £ | Owned% | Score | Form | ep_next | xGI/90 | DefCon/90 | Next 3 avg FDR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | O.Dango | BRE | 6.3 | 2.5 | 25.85 | 7.0 | 7.0 | 0.39 | 9.31 | 2.3 |
-| Wirtz | LIV | 8.1 | 36.5 | 25.69 | 7.2 | 7.2 | 0.51 | 7.75 | 3.0 |
-| Barnes | NEW | 6.5 | 24.0 | 24.55 | 7.2 | 7.2 | 0.44 | 5.72 | 3.3 |
-| Lewis-Potter | BRE | 5.6 | 3.4 | 23.79 | 6.4 | 6.4 | 0.36 | 8.49 | 2.3 |
+| Wirtz | LIV | 8.1 | 36.6 | 25.69 | 7.2 | 7.2 | 0.51 | 7.75 | 3.0 |
+| Barnes | NEW | 6.5 | 23.9 | 24.55 | 7.2 | 7.2 | 0.44 | 5.72 | 3.3 |
+| Lewis-Potter | BRE | 5.6 | 3.5 | 23.79 | 6.4 | 6.4 | 0.36 | 8.49 | 2.3 |
 | Rudoni | COV | 5.1 | 4.5 | 23.05 | 6.4 | 6.4 | 0.45 | 7.89 | 3.0 |
-| Neto | CHE | 6.5 | 4.6 | 22.37 | 6.0 | 6.0 | 0.37 | 6.77 | 2.3 |
+| Neto | CHE | 6.5 | 4.7 | 22.37 | 6.0 | 6.0 | 0.37 | 6.77 | 2.3 |
 | Anthony | BRE | 5.9 | 0.4 | 21.19 | 5.4 | 5.4 | 0.46 | 8.35 | 2.3 |
 | Yeremy | CRY | 5.5 | 0.5 | 21.14 | 6.0 | 6.0 | 0.39 | 7.99 | 3.3 |
 
 **FWD**
 | Player | Team | £ | Owned% | Score | Form | ep_next | xGI/90 | DefCon/90 | Next 3 avg FDR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Calvert-Lewin | LEE | 6.4 | 27.1 | 23.35 | 6.6 | 6.6 | 0.58 | 3.46 | 2.7 |
 | Haaland | MCI | 15.8 | 78.1 | 22.72 | 6.2 | 6.2 | 0.84 | 3.83 | 3.0 |
 | N.Jackson | AVL | 7.1 | 31.6 | 18.47 | 5.4 | 5.4 | 0.63 | 2.87 | 3.7 |
 | Havertz | ARS | 7.4 | 6.0 | 17.2 | 4.4 | 4.4 | 0.44 | 3.07 | 2.0 |
 | Thomas-Asante | COV | 5.0 | 0.9 | 15.45 | 4.4 | 4.4 | 0.38 | 6.22 | 3.0 |
-| Evanilson | BOU | 6.7 | 31.5 | 15.3 | 3.8 | 3.8 | 0.54 | 5.69 | 2.3 |
+| Evanilson | BOU | 6.7 | 31.7 | 15.3 | 3.8 | 3.8 | 0.54 | 5.69 | 2.3 |
 | Barry | EVE | 5.7 | 11.2 | 14.98 | 3.8 | 3.8 | 0.71 | 3.19 | 3.0 |
-| Delap | NFO | 5.3 | 1.5 | 12.17 | 3.2 | 3.2 | 0.45 | 3.72 | 3.0 |
+| Delap | NFO | 5.3 | 1.6 | 12.17 | 3.2 | 3.2 | 0.45 | 3.72 | 3.0 |
+| Strand Larsen | CRY | 5.9 | 0.4 | 12.05 | 3.4 | 3.4 | 0.40 | 4.04 | 3.3 |
 
 ## DEFCON BANKERS (hidden +2/game: DEF ≥10, MID ≥12 actions/90)
 
@@ -138,19 +138,18 @@ David: rank 5 of 9+ · 82 pts behind 1st.
 
 ## PRICE WATCH (net transfers this GW)
 
-**Likely risers:** Ødegaard (+237684), Hill (+200803), Calvert-Lewin (+172152), Muharemović (+171087), Evanilson (+110392), Rogers (+102114), Groß (+98136), Lewis-Potter (+87762)
-**Likely fallers:** Isak (-244507), Konsa (-229164), Van Hecke (-202572), Virgil (-124815), Cherki (-112479), B.Fernandes (-84696), Cunha (-75227), Schade (-72083)
+**Likely risers:** Ødegaard (+259876), Hill (+215668), Muharemović (+181775), Calvert-Lewin (+169228), Evanilson (+124502), Rogers (+107056), Groß (+105960), Lewis-Potter (+92052)
+**Likely fallers:** Isak (-257680), Konsa (-239966), Van Hecke (-226407), Virgil (-132444), Cherki (-116234), B.Fernandes (-91459), Cunha (-80573), Schade (-75400)
 **In David's squad at drop risk:** Isak
-**Price changes since last build:** Ødegaard 6.6→6.7, Maitland-Niles 4.4→4.3, Fatawu 5.4→5.3, Philogene 5.4→5.3
 
 ## DIFFERENTIALS (<10% owned, high model score)
 
 | Player | Team | Pos | £ | Owned% | Score |
 | --- | --- | --- | --- | --- | --- |
 | O.Dango | BRE | MID | 6.3 | 2.5 | 25.85 |
-| Lewis-Potter | BRE | MID | 5.6 | 3.4 | 23.79 |
+| Lewis-Potter | BRE | MID | 5.6 | 3.5 | 23.79 |
 | Rudoni | COV | MID | 5.1 | 4.5 | 23.05 |
-| Neto | CHE | MID | 6.5 | 4.6 | 22.37 |
+| Neto | CHE | MID | 6.5 | 4.7 | 22.37 |
 | Anthony | BRE | MID | 5.9 | 0.4 | 21.19 |
 | Yeremy | CRY | MID | 5.5 | 0.5 | 21.14 |
 | Kelleher | BRE | GKP | 5.0 | 6.4 | 20.96 |
@@ -162,21 +161,21 @@ David: rank 5 of 9+ · 82 pts behind 1st.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | McConnell | LIV | MID | 4.3 | 0.2 | 1 | 0.2 | 180 | TOT(H)3 HUL(A)3 AVL(A)3 | 18.2 |
 | Latibeaudiere | COV | DEF | 3.9 | 0.0 | 1 | 0.0 | 180 | BOU(A)3 CHE(H)3 BRE(H)3 | 18.0 |
-| Ajayi | HUL | DEF | 4.2 | 6.0 | 1301 | 11.9 | 8.58 | MCI(A)5 LIV(H)4 LEE(H)3 | 9.7 |
+| Ajayi | HUL | DEF | 4.2 | 6.0 | 1301 | 12.0 | 8.58 | MCI(A)5 LIV(H)4 LEE(H)3 | 9.7 |
 | Mendy | HUL | DEF | 4.1 | 5.4 | 969 | 4.3 | 12.63 | MCI(A)5 LIV(H)4 LEE(H)3 | 8.8 |
 | Elvedi | LEE | DEF | 4.5 | 5.4 | 1118 | 0.5 | 9.1 | FUL(H)2 AVL(A)3 HUL(A)3 | 8.8 |
-| Hume | SUN | DEF | 4.1 | 5.4 | 1090 | 2.0 | 6.94 | CRY(H)2 EVE(A)3 MUN(A)3 | 8.5 |
+| Hume | SUN | DEF | 4.1 | 5.4 | 1090 | 2.1 | 6.94 | CRY(H)2 EVE(A)3 MUN(A)3 | 8.5 |
 | Slater | HUL | MID | 4.5 | 4.8 | 1300 | 3.7 | 7.48 | MCI(A)5 LIV(H)4 LEE(H)3 | 8.4 |
 | O'Nien | SUN | DEF | 3.9 | 5.6 | 817 | 2.8 | 9.69 | CRY(H)2 EVE(A)3 MUN(A)3 | 8.4 |
 | Kayode | BRE | DEF | 4.5 | 5.0 | 1191 | 6.8 | 5.06 | NEW(H)3 IPS(A)2 COV(A)2 | 8.2 |
 | Reinildo | SUN | DEF | 4.4 | 3.8 | 1242 | 0.2 | 7.75 | CRY(H)2 EVE(A)3 MUN(A)3 | 7.3 |
-| Gudmundsson | LEE | DEF | 4.5 | 4.4 | 983 | 0.2 | 4.39 | FUL(H)2 AVL(A)3 HUL(A)3 | 7.0 |
 | Ahoka | SUN | MID | 4.4 | 4.0 | 561 | 0.3 | 13.8 | CRY(H)2 EVE(A)3 MUN(A)3 | 6.6 |
 | Egan | HUL | DEF | 3.9 | 3.0 | 1112 | 5.1 | 10.68 | MCI(A)5 LIV(H)4 LEE(H)3 | 6.5 |
 | Tete | FUL | DEF | 4.4 | 4.0 | 511 | 0.2 | 13.21 | LEE(A)4 BHA(H)4 ARS(H)4 | 6.5 |
+| Thomas | COV | DEF | 3.9 | 2.8 | 1126 | 6.2 | 11.51 | BOU(A)3 CHE(H)3 BRE(H)3 | 6.5 |
 
-**£4.0-or-less bargain bin (likely starters):** Latibeaudiere (COV, DEF, £3.9), O'Nien (SUN, DEF, £3.9), Egan (HUL, DEF, £3.9)
-**Cheap players the crowd is buying now (price-rise watch):** Kayode £4.5 (+40606)
+**£4.0-or-less bargain bin (likely starters):** Latibeaudiere (COV, DEF, £3.9), O'Nien (SUN, DEF, £3.9), Egan (HUL, DEF, £3.9), Thomas (COV, DEF, £3.9)
+**Cheap players the crowd is buying now (price-rise watch):** Kayode £4.5 (+43425), O'Nien £3.9 (+20350)
 
 ## FIXTURE DIFFICULTY — next 6 (sorted easiest first)
 
